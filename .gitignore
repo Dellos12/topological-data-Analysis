@@ -1,0 +1,30 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes Conda/VirtualEnvs
+.venv/
+env/
+anaconda3/
+
+# Dados e Telemetria (CRÍTICO)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.h5
+data/processed/*.bin
+data/processed/*.csv
+
+# openFrameworks / C++ build files
+obj/
+bin/
+*.o
+*.so
+*.dylib
+*.app
+.vscode/
+
+# Logs e Sistema
+.DS_Store
+*.log
